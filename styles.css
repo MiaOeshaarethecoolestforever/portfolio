@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a:link{
+    color: white;
+    text-decoration-color: white;
+}
+a:visited{
+    color: white;
+    text-decoration-color: white;
+}
+a:hover{
+    color:white ;
+    text-decoration-color: white;
+}
+a:active{
+    color:white ;
+    text-decoration-color: white;
+}
+
+.h1{
+    margin-top: 20px;
+    padding: 5px;
+    background-color: #3e1f47;
+    border-radius: 5px;
+    border: 1px solid black;
+    color: white;
+}
+
+.header1{
+    display: flex;
+    background-color: #2c0735;
+    height: 120px;
+    width: 100vw;
+    align-items:center;
+    align-content: center;
+}
+.head{
+    margin-left: 30px;
+    color: white;
+}
+
+.links{
+
+    display: flex;
+    font-size: 20px;
+    gap: 50px;
+    margin-left: 800px;
+}
+
+.maintop{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    flex-grow: 1;
+    color: white;
+    background-image: url('space.jpg');
+    background-size:cover;
+}
+
+
+.container1{
+    display: flex;
+    gap: 90px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+
+.box1{
+    background-color: #654c6c;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+}
+
+.box2{
+    background-color: #2c0735;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+}
+
+.container2{
+    display: flex;
+    gap: 90px;
+    margin-bottom: 30px;
+}
+.box3{
+    background-color: #2c0735;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+}
+.box4{
+    background-color: #654c6c;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+}
+
+
+
+.footer{
+    display: flex;
+    background-color: #6D4C3D;
+    
+}
+
+
+
+
+
+
+
+/*projects Page CSS*/
+.header2{
+    display: flex;
+    background-color: #6D4C3D;
+    height: 120px;
+    width: 100vw;
+    align-items:center;
+    align-content: center;
+}
+
+/*resumes Page CSS*/
+
+.header3{
+    display: flex;
+    background-color: #6D4C3D;
+    height: 120px;
+    width: 100vw;
+    align-items:center;
+    align-content: center;
+}
+
+/*contacts Page CSS*/
+.header4{
+    display: flex;
+    background-color: #6D4C3D;
+    height: 120px;
+    width: 100vw;
+    align-items:center;
+    align-content: center;
+}
+
+
+
+
